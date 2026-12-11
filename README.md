@@ -4,6 +4,19 @@
 
 KOS 是构建在 Kubernetes 上的 homelab 操作系统项目。它为家庭实验室提供一个浏览器桌面，用来管理应用、查看运行状态和维护集群。
 
+本仓库是项目索引，不是发行物：这里不提供安装命令；各组件的取得方式、适用前置和当前能力，请查阅对应仓库已公布的说明，本页不复述这些细节。
+
+## 按角色开始
+
+- **试用者**：安装、引导、升级和状态查询从 [`kosadm`](https://github.com/tsic404/kosadm) 开始；集群与节点要求按该仓已公布的说明确认。浏览器桌面和应用宿主见 [`kos-dashboard`](https://github.com/tsic404/kos-dashboard)，控制面职责与对象边界见 [`kosd`](https://github.com/tsic404/kosd)。
+- **扩展作者**：从 [`kos-sdk`](https://github.com/tsic404/kos-sdk) 的清单与打包工具开始；用 [`kos-conformance`](https://github.com/tsic404/kos-conformance) 检查能力、Provider、扩展和应用是否符合契约。
+- **源码读者**：按下方项目地图进入对应仓库。平台能力在 `kosd` 与 `kos-node`，桌面和应用宿主在 `kos-dashboard`，各系统应用在各自仓库维护。
+
+## 支持边界
+
+- 各组件的可用状态、限制和维护说明由对应仓库的 README 负责；本页只做导航，不把单个组件的状态外推到整个系统。
+- 许可与支持渠道尚未公布；本页不提供许可条款或支持承诺。
+
 ## 架构
 
 - **Kubernetes** 负责调度和运行工作负载、服务发现与存储绑定。
@@ -12,7 +25,7 @@ KOS 是构建在 Kubernetes 上的 homelab 操作系统项目。它为家庭实�
 
 ## 项目地图
 
-本仓库是项目入口。安装和维护工具见 [`kosadm`](https://github.com/tsic404/kosadm)，扩展开发见 [`kos-sdk`](https://github.com/tsic404/kos-sdk)。各组件的用法和当前进展见对应仓库的 README。
+下表列出项目内的仓库及其职责；每个仓库的用法和当前进展见其 README。
 
 | 项目 | 类型 | 职责 | 实现仓 |
 |---|---|---|---|
